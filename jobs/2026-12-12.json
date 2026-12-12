@@ -1,0 +1,32 @@
+[
+ {
+  "track": "Finance",
+  "location": "Remote - United States",
+  "pay": "$110-120K + equity",
+  "posted": "2026-12-12",
+  "fit": "Good",
+  "ats": "Ashby",
+  "n": 1,
+  "title": "Fraud Intelligence Analyst, AML",
+  "company": "SentiLink",
+  "url": "https://jobs.ashbyhq.com/sentilink/4e599acf-ec79-4d07-af26-a15062a2a7f5/application",
+  "why_fit": "Asks 2-3 years in fraud, risk or analytics with SQL/Python preferred; his reconciliation exception work and Python automation map, but he has no formal fraud casework.",
+  "why_us": "SentiLink's Fraud Intelligence Team sits between fraud casework, product and revenue, and the AML vertical puts that work in front of banks that need to resolve identities cleanly. I like that the job turns case-level judgment into clear narratives for partners. At AMG Family Dental I built a Python reconciliation that flags underpaid claims and cut a five-hour weekly process to one, so I am used to spotting the exceptions in high-volume data and explaining what they mean to decision makers.",
+  "cover_letter": "Dear Hiring Manager,\n\nI am applying for the Fraud Intelligence Analyst, AML role at SentiLink. The posting describes investigating and labeling cases at scale, quantifying emerging patterns and turning that analysis into clear narratives for partners and Product. That combination of detail work and communication is where I have spent most of my career so far.\n\nAs Financial Manager at AMG Family Dental in Belmont, I oversee billing, collections and revenue tracking for a practice serving over 1,000 patients a year. I automated our weekly insurance payment reconciliation with Python, which cut processing time from five hours to one and flagged underpaid claims for follow-up. Improving reporting and reconciliation in Dentrix also helped me identify and recover more than $500K in annual revenue. Each of those wins came from reviewing large volumes of records, finding the ones that did not fit, and tracing why.\n\nAt Northrop Grumman I audited more than 100 financial models for accuracy, compliance and internal controls, and I presented cost-saving recommendations to senior leadership. That taught me to judge edge cases against rules and to write findings that a non-specialist can act on. I use SQL and Python, and my M.A. in International Economics and Finance from Brandeis included econometrics and statistics.\n\nI want to be direct: I have not worked fraud cases professionally, and your posting asks for two to three years in fraud, risk or a related analytical field. What I bring is financial controls experience, comfort with ambiguous data and a record of learning new systems quickly. I would welcome the chance to build fraud domain depth on your team and to help explain AML findings to bank partners in terms they care about, which are losses avoided and cost.\n\nSincerely,\nAlexander Airapetian"
+ },
+ {
+  "track": "Finance",
+  "location": "Remote - United States",
+  "pay": "$110-120K + equity",
+  "posted": "2026-12-12",
+  "fit": "Good",
+  "ats": "Ashby",
+  "n": 2,
+  "title": "Fraud Intelligence Analyst, Insurance",
+  "company": "SentiLink",
+  "url": "https://jobs.ashbyhq.com/sentilink/8e9e2ec4-419f-4519-8b6d-314c825d3cb0/application",
+  "why_fit": "Same 2-3 year fraud/risk analytics ask with SQL/Python preferred; his insurance claim reconciliation at AMG is directly relevant to the insurance vertical.",
+  "why_us": "The Insurance track at SentiLink is the part of this team that matches my daily work most closely. At AMG Family Dental I handle insurance claim submission, payment reconciliation and follow-up, and my Python reconciliation flags underpaid claims, so I already read claim data looking for what looks wrong. SentiLink asks analysts to quantify fraud patterns and their business impact, and I have done similar quantification with the $500K+ in annual revenue I helped recover. I would like to apply that eye to fraud on the carrier side.",
+  "cover_letter": "Dear Hiring Manager,\n\nI am applying for the Fraud Intelligence Analyst, Insurance role at SentiLink. Your description of the work, investigating cases at scale, quantifying fraud patterns and their business impact, and explaining findings to partners, fits how I already approach insurance data.\n\nI am the Financial Manager at AMG Family Dental in Belmont, where I direct billing, collections and revenue tracking for a practice serving over 1,000 patients a year. I streamline insurance claim submission and follow-up, which reduced A/R aging by 10%. I also automated the weekly insurance payment reconciliation with Python, cutting processing time from five hours to one and flagging underpaid claims for follow-up. Better reporting and reconciliation in Dentrix helped me find and recover more than $500K in annual revenue.\n\nEarlier, as a Financial Analyst Intern at Northrop Grumman, I audited more than 100 financial models for accuracy, compliance and internal controls and presented cost-saving recommendations to senior leadership. I know how to hold a record against a rule, document why it fails and present the result clearly. I work in SQL and Python, and my graduate coursework in econometrics and statistics at Brandeis gives me a foundation for sizing patterns in data.\n\nTo be plain about the gap, I have not investigated fraud cases, and the posting asks for two to three years in fraud, risk or a related analytical field. My background is finance operations and controls. I learn new systems quickly, I am comfortable with high-volume, ambiguous work, and I can explain a finding in terms of dollars. I would like to build fraud expertise on your insurance vertical and bring my claims experience with me.\n\nSincerely,\nAlexander Airapetian"
+ }
+]
