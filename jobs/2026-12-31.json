@@ -1,0 +1,17 @@
+[
+ {
+  "n": 1,
+  "track": "Finance",
+  "title": "Revenue Accountant",
+  "company": "Sift",
+  "location": "Remote - USA",
+  "pay": "Not listed",
+  "posted": "2026-12-28",
+  "fit": "Good",
+  "ats": "Ashby",
+  "url": "https://jobs.ashbyhq.com/sift/716e838e-f4a6-4662-a759-02df89079531",
+  "why_fit": "AR, collections and reconciliation work mirrors his AMG A/R and Python reconciliation results; posting asks 2-4 yrs at a software company.",
+  "why_us": "Sift's Revenue Accountant role covers the part of finance I already do every week: following up on past-due balances, reconciling billing to the ledger and keeping cash accurate through close. At AMG Family Dental I cut A/R aging 10% by streamlining claim follow-up, and I automated a weekly payment reconciliation in Python, taking it from 5 hours to 1. Sift's usage-based billing, reconciled across Snowflake, M3ter and NetSuite, is a bigger version of that same problem, and the interest in using AI tools to speed up reconciliations fits my AI research work at FYND and my Python automation.",
+  "cover_letter": "Dear Hiring Manager,\n\nI am applying for the Revenue Accountant role on Sift's finance team. The job centers on accounts receivable, collections and reconciliations, and that is the work I have done at AMG Family Dental in Belmont since August 2023.\n\nAs Financial Manager I run billing, collections and revenue tracking for a practice serving more than 1,000 patients a year. By improving financial reporting and reconciliation in Dentrix, I identified and recovered over $500K in annual revenue. I also reduced A/R aging by 10% by streamlining claim submission and follow-up, which means I am used to working past-due balances and answering billing questions directly. I will be upfront that my receivables experience comes from healthcare rather than a software company, and that the 2-4 years you ask for is at the high end of what I can show in AR and billing specifically.\n\nWhat I would add quickly is the reconciliation discipline. I built a Python process that automated our weekly insurance payment reconciliation, cutting processing time from 5 hours to 1 and flagging underpaid claims for follow-up. Your posting describes reconciling usage across Snowflake, M3ter and NetSuite and using AI tools to speed up reviews, and I would like to build that kind of automation for you. My SQL and Python (Pandas, NumPy) skills and my AI research internship at FYND in Tokyo, where I studied AI recruiting tools, make me comfortable with that direction.\n\nEarlier, as a Financial Analyst Intern at Northrop Grumman, I audited more than 100 financial models for accuracy, compliance and internal controls, so I understand the audit and documentation side of month-end close. I also build the annual budget and monthly forecasts at AMG, so I am comfortable with deadlines.\n\nI have an M.A. in International Economics and Finance from Brandeis and a B.S. in Finance from Suffolk, am a US citizen and am available immediately. I would welcome the chance to talk about the role.\n\nSincerely,\nAlexander Airapetian"
+ }
+]
